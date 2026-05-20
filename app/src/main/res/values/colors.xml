@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="powerpuff_pink">#FFEA4C89</color>
+    <color name="powerpuff_blue">#FF5FD1FF</color>
+    <color name="powerpuff_green">#FF66E36B</color>
+    <color name="powerpuff_yellow">#FFFFE66D</color>
+    <color name="powerpuff_cream">#FFFFF6E0</color>
+    <color name="powerpuff_gray">#FF8C8C8C</color>
+</resources>

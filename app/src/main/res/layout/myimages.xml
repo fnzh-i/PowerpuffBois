@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".MainActivity"
+    android:weightSum="3"
+    android:layout_weight="1"
+    android:padding="8dp"
+    android:background="@drawable/panel_powerpuff"
+    >
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:weightSum="4"
+        android:layout_weight="1"
+        android:padding="6dp"
+        android:layout_marginBottom="6dp">
+        <ImageView
+            android:id="@+id/iv11"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_weight="1"/>
+        <ImageView
+            android:id="@+id/iv12"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_marginStart="8dp" />
+        <ImageView
+            android:id="@+id/iv13"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_marginStart="8dp" />
+        <ImageView
+            android:id="@+id/iv14"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:weightSum="4"
+        android:layout_weight="1"
+        android:padding="6dp"
+        android:layout_marginBottom="6dp">
+        <ImageView
+            android:id="@+id/iv21"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_weight="1"/>
+        <ImageView
+            android:id="@+id/iv22"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_marginStart="8dp" />
+        <ImageView
+            android:id="@+id/iv23"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_marginStart="8dp" />
+        <ImageView
+            android:id="@+id/iv24"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:weightSum="4"
+        android:layout_weight="1"
+        android:padding="6dp">
+        <ImageView
+            android:id="@+id/iv31"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_weight="1"/>
+        <ImageView
+            android:id="@+id/iv32"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_marginStart="8dp" />
+        <ImageView
+            android:id="@+id/iv33"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_marginStart="8dp" />
+        <ImageView
+            android:id="@+id/iv34"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/bgcard_powerpuff"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+</LinearLayout>
